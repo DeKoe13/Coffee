@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Tuffy:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart - Coffee Haven</title>
+  <link rel="stylesheet" href="VibeCafe.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <div class="nav-container">
+    <div class="logo">Vibe Café</div>
+
+    <nav>
+      <ul class="sidebar">
+        <li onclick=hideSidebar()> <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="26" viewBox="0 -960 960 960" width="26" fill="#e3e3e3"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
+      
+        <li><a href="Home.html">Home</a></li>
+        <li><a href="CoffeeMenu.html">Coffee</a></li>
+        <li><a href="Equipments.html">Equipment</a></li>
+        <li><a href="Cart.html">Cart</a></li>
+        <li><a href="Event.html">Events</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+                        <li><a href="Offer.html">Offer</a></li>
+
+      </ul>
+      <ul>
+        <li class="hideOnMobile"><a href="Home.html">Home</a></li>
+        <li class="hideOnMobile"><a href="CoffeeMenu.html">Coffee</a></li>
+        <li class="hideOnMobile"><a href="Equipments.html">Equipment</a></li>
+        <li class="hideOnMobile"><a href="Cart.html">Cart</a></li>
+        <li class="hideOnMobile"><a href="Event.html">Events</a></li>
+        <li class="hideOnMobile"><a href="Contact.html">Contact</a></li>
+                        <li class="hideOnMobile"><a href="Offer.html">Offer</a></li>
+
+        <li class="menu-button" onclick=showSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26" viewBox="0 -960 960 960" width="26" fill="#e3e3e3"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+   <section class="hero" style="background-image: url('photo/Affogato Recipe.jpg');">
+  <div class="overlay">
+    <div class="content">
+      <h2>Welcome from Vibe Café</h2>
+      <p>"Let the soothing warmth of our handcrafted blends awaken your spirit and inspire your day."</p>
+    </div>
+  </div>
+</section>
+
+<main class="cart-section">
+  <h1>Your Cart</h1>
+  <table class="cart-table">
+    <thead>
+      <tr>
+        <th>Item</th>
+        <th>Qty</th>
+        <th>Price</th>
+        <th>Remove</th>
+      </tr>
+    </thead>
+    <tbody id="cart-body">
+      <!-- JS will populate this -->
+    </tbody>
+  </table>
+  <div class="cart-summary">
+    <p>Total: $<span id="cart-total">0.00</span></p>
+    <button class="checkout-btn">Checkout</button>
+  </div>
+</main>
+
+<script src="VibeCafe.js"></script>
+  <script>displayCart();</script>
+
+<footer class="footer">
+  <div class="footer-columns">
+    <div>
+      <h5>📍</h5>
+      <p>No. 38, Khattar St<br>Yangon</p>
+    </div>
+    <div>
+      <h5>📅</h5>
+      <p>Book Appointment<br>+959421626331</p>
+    </div>
+    <div>
+      <h5>🕒</h5>
+      <p>Mon - Sat: 7:00AM - 8:00PM<br>Sunday: CLOSED</p>
+    </div>
+  </div>
+  <p class="footer-bottom">
+    2025 ALL RIGHTS RESERVED · VIBE COFFEE DESIGN BY SMAUEL.
+  </p>
+</footer>
+
+<script src="VibeCafe.js" defer></script>
+</body>
+</html>

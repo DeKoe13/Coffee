@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Tuffy:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="VibeCafe.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee Haven - Home</title>
+  <link rel="stylesheet" href="Cart.html">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=close">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+
+  
+</head>
+<body>
+
+<div id="popup" class="popup-overlay">
+  <div class="popup-box">
+    <span class="close-btn" id="closePopup">&times;</span>
+    <h2>Welcome to VibeCafé!</h2>
+    <p>Special offer BUY one GET one FREE!!!</p>
+  </div>
+</div>
+
+
+<header>
+  <div class="nav-container">
+    <div class="logo">Vibe Café</div>
+
+    <nav>
+      <ul class="sidebar">
+        
+        <li onclick=hideSidebar()> <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="26" viewBox="0 -960 960 960" width="26" fill="#e3e3e3"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
+      
+        <li><a href="Home.html">Home</a></li>
+        <li><a href="CoffeeMenu.html">Coffee</a></li>
+        <li><a href="Equipments.html">Equipment</a></li>
+        <li><a href="Cart.html">Cart</a></li>
+        <li><a href="Event.html">Events</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+        <li><a href="Offer.html">Offer</a></li>
+
+      </ul>
+      <ul>
+        <li class="hideOnMobile"><a href="Home.html">Home</a></li>
+        <li class="hideOnMobile"><a href="CoffeeMenu.html">Coffee</a></li>
+        <li class="hideOnMobile"><a href="Equipments.html">Equipment</a></li>
+        <li class="hideOnMobile"><a href="Cart.html">Cart</a></li>
+        <li class="hideOnMobile"><a href="Event.html">Events</a></li>
+        <li class="hideOnMobile"><a href="Contact.html">Contact</a></li>
+        <li class="hideOnMobile"><a href="Offer.html">Offer</a></li>
+
+        <li class="menu-button" onclick=showSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26" viewBox="0 -960 960 960" width="26" fill="#e3e3e3"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+
+
+  <div class="search-container">
+    <input type="search" placeholder="Search..." class="search-input">
+    <button class="search-btn">Search</button>
+  </div>
+
+   <section class="hero" style="background-image: url('photo/Affogato Recipe.jpg');">
+  <div class="overlay">
+    <div class="content">
+      <h2>Welcome from Vibe Café</h2>
+      <p>"Let the soothing warmth of our handcrafted blends awaken your spirit and inspire your day."</p>
+      
+      <a href="#1" class="btn">About Us</a>
+    </div>
+  </div>
+</section>
+
+<br>
+
+  <h1>SPECIAL COFFEE MENU</h1>
+
+<section class="featured">
+  <div class="box">
+    <img src="photo/OurSignatureLatte.jpg" alt="Latte">
+    <h2>Our Signature Latte</h2>
+    <p class="price">$4.50</p>
+    <button onclick="addToCart('Signature Latte',4.50)">Add to Cart</button>
+  </div>
+  <div class="box">
+    <img src="photo/Espresso.jpg" alt="Espresso">
+    <h2>Bold Espresso</h2>
+    <p class="price">$3.75</p>
+    <button onclick="addToCart ('Espresso',3.75)">Add to Cart</button>
+  </div>
+  <div class="box">
+    <img src="photo/ColdBrew.jpg" alt="Cold Brew">
+    <h2>Refreshing Cold Brew</h2>
+    <p class="price">$4.25</p>
+    <button onclick="addToCart ('Cold Brew',4.25)">Add to Cart</button>
+  </div>
+
+
+  </section>
+
+       <br>
+   
+     <h1> CUSTOMERS REVIEWS </h1>
+<section class="reviews">
+  <div class="review-header">
+
+
+    <p>See what our customers are saying about their experience at Coffee Haven.</p>
+  </div>
+
+  <div class="review-list">
+    <div class="review">
+      <p class="message">“Best coffee I’ve ever had! The aroma, taste, and vibe are just perfect.”</p>
+      <h4 class="name">— Sarah J.</h4>
+    </div>
+    <div class="review">
+      <p class="message">“Absolutely love this place. Friendly staff and cozy atmosphere.”</p>
+      <h4 class="name">— David L.</h4>
+    </div>
+    <div class="review">
+      <p class="message">“Great location and amazing drinks. Highly recommend the cold brew.”</p>
+      <h4 class="name">— Emily W.</h4>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<br>
+
+ <h1> SPECIAL EQUIPMENT</h1>
+
+  <section class="featured">
+   
+  <div class="box">
+    <img src="photo/FrenchPress.jpg" alt="French Press">
+    <h2>French Press</h2>
+    <p>Rich, full-bodied coffee with a traditional brewing method. Just add hot water and press.</p>
+        <p class="price">$4.25</p>
+    <button onclick="addToCart ('French Press',4.25)">Add to Cart</button>
+
+  </div>
+  <div class="box">
+    <img src="photo/EspressoMachine.jpg" alt="Espresso Machine">
+    <h2>Espresso Machine</h2>
+    <p>Professional espresso right at home. Create café-style drinks anytime.</p>
+            <p class="price">$4.25</p>
+    <button onclick="addToCart ('Espresso Machine',4.25)">Add to Cart</button>
+
+  </div>
+  <div class="box">
+    <img src="photo/Grinder.jpg" alt="Coffee Grinder">
+    <h2>Grinder</h2>
+    <p>Freshly ground beans for every brew. Adjustable settings for perfect results.</p>
+              <p class="price">$4.25</p>
+    <button onclick="addToCart ('Grinder',4.25)">Add to Cart</button>
+
+  </div>
+
+</section>
+
+ <section id="1" class="about">
+  <div class="about-container">
+    <div class="about-text">
+      <h2>ABOUT <span>Vibe Café</span></h2>
+      <p>
+        At Coffee Haven, we believe coffee is more than just a drink—it's an experience.
+        We source our beans from sustainable farms around the world, crafting unique blends 
+        that reflect both tradition and innovation.
+      </p>
+      <p>
+        Whether you're a casual coffee lover or a brewing expert, our boutique offers
+        something for everyone: signature drinks, premium brewing tools, and
+        expert-led workshops designed to elevate your coffee journey.
+      </p>
+    </div>
+    <div class="about-image">
+      <img class="w3-animate-fading"src="photo/1.jpg" alt="Coffee cup and beans">
+  </div>
+  </div>
+</section>
+
+
+
+   <footer class="footer">
+    <div class="footer-columns">
+      <div>
+        <h5>📍</h5>
+        <p>No. 38, Khattar St<br>Yangon</p>
+      </div>
+      <div>
+        <h5>📅</h5>
+        <p>Book Appointment<br>+959421626331</p>
+      </div>
+      <div>
+        <h5>🕒</h5>
+        <p>Mon - Sat: 7:00AM - 8:00PM<br>Sunday: CLOSED</p>
+      </div>
+    </div>
+    <p class="footer-bottom">
+      2025 ALL RIGHTS RESERVED · VIBE COFFEE DESIGN BY SMAUEL.
+    </p>
+  </footer>
+
+  <script src="VibeCafe.js"></script>
+
+</body>
+</html>

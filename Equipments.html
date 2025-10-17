@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Tuffy:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="VibeCafe.css">
+    <script src="VibeCafe.js" defer></script>
+    <title>Document</title>
+</head>
+<body>
+
+<header>
+  <div class="nav-container">
+    <div class="logo">Vibe Café</div>
+
+    <nav>
+      <ul class="sidebar">
+        <li onclick=hideSidebar()> <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="26" viewBox="0 -960 960 960" width="26" fill="#e3e3e3"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></a></li>
+      
+        <li><a href="Home.html">Home</a></li>
+        <li><a href="CoffeeMenu.html">Coffee</a></li>
+        <li><a href="Equipments.html">Equipment</a></li>
+        <li><a href="Cart.html">Cart</a></li>
+        <li><a href="Event.html">Events</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+                        <li><a href="Offer.html">Offer</a></li>
+
+      </ul>
+      <ul>
+        <li class="hideOnMobile"><a href="Home.html">Home</a></li>
+        <li class="hideOnMobile"><a href="CoffeeMenu.html">Coffee</a></li>
+        <li class="hideOnMobile"><a href="Equipments.html">Equipment</a></li>
+        <li class="hideOnMobile"><a href="Cart.html">Cart</a></li>
+        <li class="hideOnMobile"><a href="Event.html">Events</a></li>
+        <li class="hideOnMobile"><a href="Contact.html">Contact</a></li>
+                        <li class="hideOnMobile"><a href="Offer.html">Offer</a></li>
+
+        <li class="menu-button" onclick=showSidebar()><a href="#"><svg xmlns="http://www.w3.org/2000/svg" height="26" viewBox="0 -960 960 960" width="26" fill="#e3e3e3"><path d="M120-240v-80h720v80H120Zm0-200v-80h720v80H120Zm0-200v-80h720v80H120Z"/></svg></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+   <section class="hero" style="background-image: url('photo/Affogato Recipe.jpg');">
+  <div class="overlay">
+    <div class="content">
+      <h2>Welcome from Vibe Café</h2>
+      <p>"Let the soothing warmth of our handcrafted blends awaken your spirit and inspire your day."</p>
+    </div>
+  </div>
+</section>
+
+<h1>Equipment</h1>
+  <section class="featured">
+   
+  <div class="box">
+    <img src="photo/FrenchPress.jpg" alt="French Press">
+    <h2>French Press</h2>
+    <p>Rich, full-bodied coffee with a traditional brewing method. Just add hot water and press.</p>
+        <p class="price">$4.25</p>
+    <button onclick="addToCart ('French Press',4.25)">Add to Cart</button>
+
+  </div>
+  <div class="box">
+    <img src="photo/EspressoMachine.jpg" alt="Espresso Machine">
+    <h2>Espresso Machine</h2>
+    <p>Professional espresso right at home. Create café-style drinks anytime.</p>
+            <p class="price">$4.25</p>
+    <button onclick="addToCart ('Espresso Machine',4.25)">Add to Cart</button>
+
+  </div>
+  <div class="box">
+    <img src="photo/Grinder.jpg" alt="Coffee Grinder">
+    <h2>Grinder</h2>
+    <p>Freshly ground beans for every brew. Adjustable settings for perfect results.</p>
+              <p class="price">$4.25</p>
+    <button onclick="addToCart ('Grinder',4.25)">Add to Cart</button>
+
+  </div>
+  <div class="box">
+    <img src="photo/55.jpg" alt="Pour Over Kit">
+    <h2>Pour Over Kit</h2>
+    <p>Control every drop for bright, flavorful coffee. Great for specialty brews.</p>
+                <p class="price">$4.25</p>
+    <button onclick="addToCart ('Pour Over Kit',4.25)">Add to Cart</button>
+
+    </div>
+    <div class="box">
+    <img src="photo/66.jpg" alt="Coffee Beans">
+    <h2>Fresh Coffee Beans</h2>
+    <p class="price">$12.00</p>
+    <button onclick="addToCart ('Coffee Beans',12.00)">Add to Cart</button>
+</div>
+<div class="box">
+    <img src="photo/77.jpg" alt="Coffee Grinder">
+    <h2>Premium Coffee Grinder</h2>
+    <p class="price">$45.00</p>
+    <button onclick="addToCart ('Coffee Grinder',45.00)">Add to Cart</button>
+</div>
+<div class="box">
+    <img src="photo/88.jpg" alt="Coffee Mug">
+    <h2>Stylish Coffee Mug</h2>
+    <p class="price">$8.00</p>
+    <button onclick="addToCart ('Coffee Mug',8.00)">Add to Cart</button>
+</div>      
+<section class="box">
+    <img src="photo/99.jpg" alt="Pour Over Coffee Maker">
+    <h2>Pour Over Coffee Maker</h2>
+    <p class="price">$20.00</p>
+    <button onclick="addToCart ('Pour Over Coffee Maker',20.00)">Add to Cart</button>
+
+<br>
+
+</section>
+</section>
+<div class="cart-container">
+  <a href="Cart.html" class="ok">Cart</a>
+</div>
+
+ <footer class="footer">
+    <div class="footer-columns">
+      <div>
+        <h5>📍</h5>
+        <p>No. 38, Khattar St<br>Yangon</p>
+      </div>
+      <div>
+        <h5>📅</h5>
+        <p>Book Appointment<br>+959421626331</p>
+      </div>
+      <div>
+        <h5>🕒</h5>
+        <p>Mon - Sat: 7:00AM - 8:00PM<br>Sunday: CLOSED</p>
+      </div>
+    </div>
+    <p class="footer-bottom">
+      2025 ALL RIGHTS RESERVED · VIBE COFFEE DESIGN BY SMAUEL.
+    </p>
+  </footer>
+
+
+</body>
+</html>
